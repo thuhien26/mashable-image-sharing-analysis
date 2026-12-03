@@ -38,7 +38,8 @@ The public UCI metadata reports a different nominal record count (39,797); this 
 | 2+ vs. 1 | +17.06% | +13.88% to +20.33% | < 0.0001 |
 | 2+ vs. 0 | +4.11% | −0.21% to +8.61% | 0.0687 |
 
-![Adjusted comparisons from the original analysis notebook](./figures/adjusted_comparisons.png)
+![Adjusted comparisons from the original analysis notebook](figures/figure02_primary_comparisons.png)
+
 **Decision:** No image-count category satisfies both decision criteria against both alternatives. The conclusion is consistent across the reported sensitivity analyses.
 
 **Recommendation:** Retain editorial judgment and evaluate 0, 1 and exactly 2 images through a randomized three-arm experiment before changing editorial policy. The illustrative sample-size calculation using historical log-share variability gives 1,996 articles per arm (5,988 total) for a 10% difference at 80% pairwise power with Bonferroni adjustment.
